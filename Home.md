@@ -1,0 +1,20 @@
+Welcome to the Door locks triggered by Gunfire wiki!
+# Introduction
+This is starting research to help keep school children safe by assisting companies create door locks that are triggered by a gunshot. This is more difficult than expected and while the potential for good is high there is also the potential for horrible mistakes to be made. For example, a load explosion with a fire at a school could leave the children locked inside the building. 
+
+# Repositories of Audio of Gunshots
+* [Gunshot Audio Forensics Dataset](http://cadreforensics.com/audio/)
+* [Google Research ML Data](https://research.google.com/audioset/dataset/gunshot_gunfire.html)
+* [Outline of the Grants for the Research](https://www.ojp.gov/pdffiles1/nij/grants/251608.pdf)
+* [Shot Spotter Gun Shots](https://opendata.dc.gov/datasets/DCGIS::shot-spotter-gun-shots/about)
+# Articles on Audio Detection of Gunshots
+* [Sound of guns: digital forensics of gun audio samples meets artificial intelligence](https://link.springer.com/article/10.1007/s11042-022-12612-w)
+* [Article above in full as pdf](https://arxiv.org/pdf/2004.07948.pdf)
+* [GUNFIRE OR PLASTIC BAG POPPING? TRAINED COMPUTER KNOWS THE DIFFERENCE](https://www.fau.edu/newsdesk/articles/gunshot-detection-study)
+* [SHOTSPOTTER: IMPACT AND USE POLICY](https://www1.nyc.gov/assets/nypd/downloads/pdf/public_information/post-final/shotspotter-nypd-impact-and-use-policy_4.9.21_final.pdf)
+* [Gunshot Audio Recordings](https://www.montana.edu/rmaher/gunshots/index.html)
+* [List of Research by Robert Maher, Ph.D. which is pretty extensive on the subject. ](https://www.montana.edu/rmaher/research.html)
+
+
+
+
