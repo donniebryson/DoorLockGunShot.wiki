@@ -17,5 +17,6 @@ This is starting research to help keep school children safe by assisting compani
 Note: there are many different products that are locks that could work for this purpose. These are just a few of them. 
 * [Gimkok 6-in-1 Keyless Front Door Lock](https://www.amazon.com/dp/B09BZ5YZ98?ref_=posts&th=1)
 * [SMONET](https://www.amazon.com/SMONET-Fingerprint-Electronic-Keypad-Bluetooth-Monitoring/dp/B08HLH2ZHP?ref_=ast_sto_dp)
-
+# Potential Directions of this Project
+My efforts and focus will most likely be towards one of two directions depending on which would be the most beneficial for my donation of time. I will either start creating an open-source API that would be a universal framework that supports a significant number of locking door mechanisms. Thus, creators of a safety system could plug-and-play various locking products. The other direction could be a open-source universal framework that would receive a API call and gave back an analysis of the sound that could support the task on the other end. I must survey the state of the art as it is now to determine what would be the most useful to the general public. 
 
