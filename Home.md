@@ -14,7 +14,8 @@ This is starting research to help keep school children safe by assisting compani
 * [SHOTSPOTTER: IMPACT AND USE POLICY](https://www1.nyc.gov/assets/nypd/downloads/pdf/public_information/post-final/shotspotter-nypd-impact-and-use-policy_4.9.21_final.pdf)
 * [Gunshot Audio Recordings](https://www.montana.edu/rmaher/gunshots/index.html)
 * [List of Research by Robert Maher, Ph.D. which is pretty extensive on the subject. ](https://www.montana.edu/rmaher/research.html)
-
-
+# Selected Door locks with AI or Networking
+* [Gimkok 6-in-1 Keyless Front Door Lock](https://www.amazon.com/dp/B09BZ5YZ98?ref_=posts&th=1)
+* [SMONET](https://www.amazon.com/SMONET-Fingerprint-Electronic-Keypad-Bluetooth-Monitoring/dp/B08HLH2ZHP?ref_=ast_sto_dp)
 
 
