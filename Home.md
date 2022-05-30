@@ -15,6 +15,7 @@ This is starting research to help keep school children safe by assisting compani
 * [Gunshot Audio Recordings](https://www.montana.edu/rmaher/gunshots/index.html)
 * [List of Research by Robert Maher, Ph.D. which is pretty extensive on the subject. ](https://www.montana.edu/rmaher/research.html)
 # Selected Door locks with AI or Networking
+Note: there are many different products that are locks that could work for this purpose. These are just a few of them. 
 * [Gimkok 6-in-1 Keyless Front Door Lock](https://www.amazon.com/dp/B09BZ5YZ98?ref_=posts&th=1)
 * [SMONET](https://www.amazon.com/SMONET-Fingerprint-Electronic-Keypad-Bluetooth-Monitoring/dp/B08HLH2ZHP?ref_=ast_sto_dp)
 
