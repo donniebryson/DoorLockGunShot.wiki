@@ -48,4 +48,11 @@ Note: there are many different products that are locks that could work for this 
 * [The best smart locks for a keyless home](https://www.techhive.com/article/582900/best-smart-lock.html)
 # Potential Directions of this Project
 My efforts and focus will most likely be towards one of two directions depending on which would be the most beneficial for my donation of time. I will either start creating an open-source API that would be a universal framework that supports a significant number of locking door mechanisms. Thus, creators of a safety system could plug-and-play various locking products. The other direction could be a open-source universal framework that would receive a API call and gave back an analysis of the sound that could support the task on the other end. I must survey the state of the art as it is now to determine what would be the most useful to the general public. 
+# Special Considerations
+Whatever system comes out of this project, it must be customizable. Tactics can change over time as more information becomes available. Responses must not be written in stone. Consider a few different situations and what would might possibly be the appropriate action:
+* Gun fire outside of the school. Seems logical that every door in the school is shutdown.
+* Gun fire inside a classroom. Seems logical that every door EXCEPT that classroom is locked. 
+* Gun fire in a hallway with students changing classes. Possibly no lock down at all. 
+* Fire alarm completely stops all lockdowns. 
+However, these are just one person, without any law enforcement or military training, thoughts on what would be the appropriate action. Whatever system needs completely configurable. 
 
