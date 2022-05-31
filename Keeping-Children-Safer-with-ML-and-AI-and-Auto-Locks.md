@@ -35,6 +35,11 @@ This is starting research to help keep school children safe by assisting compani
 * [Comparison between general cross correlation and a template-matching scheme in the application of acoustic gunshot detection](https://ieeexplore.ieee.org/document/6757698)
 * [Gunshot recognition using low level features in the time domain](https://ieeexplore.ieee.org/document/8376372)
 * [MIKES gunshot detection system prototype](https://ieeexplore.ieee.org/document/6830673)
+* Patent Application US 20220157139 A1 - SYSTEM AND METHOD FOR PROPERTY MONITORING
+* Patent Application US 20220148397 A1 - APPARATUS, SYSTEM, AND METHOD FOR SECURITY COUNTERMEASURE SYSTEM
+* Patent Application US 20220148393 A1 - EMERGENCY EVACUATION PROCESS
+* Patent Application US 20220122391 A1 - SECURITY SURVEILLANCE AND ENTRY MANAGEMENT SYSTEM
+* Patent Application US 20220122361 A1 - AUTOMATED SURVEILLANCE SYSTEM AND METHOD THEREFOR
 # Selected Door locks with AI or Networking
 Note: there are many different products that are locks that could work for this purpose. These are just a few of them. 
 * [Gimkok 6-in-1 Keyless Front Door Lock](https://www.amazon.com/dp/B09BZ5YZ98?ref_=posts&th=1)
