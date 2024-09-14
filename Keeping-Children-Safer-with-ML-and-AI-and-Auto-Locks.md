@@ -1,5 +1,5 @@
 # Introduction
-This is starting research to help keep school children safe by assisting companies create door locks that are triggered by a gunshot. This is more difficult than expected and while the potential for good is high there is also the potential for horrible mistakes to be made. For example, a load explosion with a fire at a school could leave the children locked inside the building. 
+This is starting research to help keep school children safe by assisting companies create door locks that are triggered by a gunshot. This is more difficult than expected and while the potential for good is high there is also the potential for horrible mistakes to be made. For example, a loud explosion with a fire at a school could leave the children locked inside the building. 
 
 # Repositories of Audio of Gunshots
 * [Gunshot Audio Forensics Dataset](http://cadreforensics.com/audio/)
